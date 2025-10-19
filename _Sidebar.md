@@ -1,4 +1,4 @@
-- [Home](Home)
-- [Alerts](/Alerts.md)
-    - [Config](/Alerts%20-%20Config.md)
-    - [Styling](/Alerts%20-%20Styling.md)
+- [Home](./Home)
+- [Alerts](./Alerts.md)
+    - [Config](./Alerts-Config)
+    - [Styling](./Alerts-Styling)
